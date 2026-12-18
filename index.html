@@ -553,289 +553,81 @@
         }
 
         /* Individual Member Selector */
-        .member-pills {
-            display: flex;
+        .member-hint {
+            font-size: 0.78rem;
+            color: var(--text-sub);
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+
+        .member-summary-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
             gap: 8px;
-            overflow-x: auto;
-            padding-bottom: 6px;
             margin-bottom: 12px;
         }
 
-        .member-pill {
-            padding: 8px 16px;
-            border-radius: var(--radius-pill);
-            font-size: 0.84rem;
-            font-weight: 600;
-            background: var(--bg-soft);
-            color: var(--text-sub);
-            white-space: nowrap;
-            transition: all 0.2s ease;
-        }
-
-        .member-pill.active {
-            background: var(--navy-900);
-            color: #FFFFFF;
-        }
-
-        /* Copy LINE Button */
-        .copy-line-btn {
-            width: 100%;
-            margin-top: 16px;
-            background: #06C755;
-            color: #FFFFFF;
-            padding: 14px 18px;
-            border-radius: var(--radius-md);
-            font-size: 0.92rem;
-            font-weight: 700;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-            box-shadow: 0 4px 12px rgba(6, 199, 85, 0.25);
-            transition: transform 0.15s ease, background 0.2s ease;
-        }
-
-        .copy-line-btn:hover {
-            background: #05B34C;
-        }
-
-        .copy-line-btn:active {
-            transform: scale(0.98);
-        }
-
-        /* ==================== SECTION 3: URGENCY LIST ==================== */
-        .filter-row {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            margin-bottom: 16px;
-        }
-
-        .filter-pill {
-            padding: 7px 13px;
-            border-radius: var(--radius-pill);
-            font-size: 0.78rem;
-            font-weight: 600;
-            background: var(--bg-soft);
-            color: var(--text-sub);
-            border: 1px solid transparent;
-            transition: all 0.2s ease;
-        }
-
-        .filter-pill.active {
-            background: var(--navy-900);
-            color: #FFFFFF;
-        }
-
-        .expense-list {
+        .member-summary-card {
             display: flex;
             flex-direction: column;
-            gap: 12px;
-        }
-
-        .expense-card {
-            background: var(--bg-warm);
-            border: 1px solid var(--border);
-            border-left: 4px solid var(--navy-900);
-            border-radius: var(--radius-lg);
-            padding: 14px;
-        }
-
-        .expense-card.lvl-red    { border-left-color: var(--red-accent); }
-        .expense-card.lvl-orange { border-left-color: var(--orange-accent); }
-        .expense-card.lvl-amber  { border-left-color: var(--amber-accent); }
-        .expense-card.lvl-green  { border-left-color: var(--green-accent); }
-        .expense-card.lvl-blue   { border-left-color: var(--blue-accent); }
-
-        .expense-top {
-            display: flex;
-            align-items: center;
+            align-items: flex-start;
             justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 6px;
-            margin-bottom: 8px;
-        }
-
-        .expense-title {
-            font-size: 0.94rem;
-            font-weight: 700;
-            color: var(--navy-900);
-            margin-bottom: 8px;
-            line-height: 1.4;
-        }
-
-        .expense-price-bar {
-            background: #FFFFFF;
-            border: 1px solid var(--border);
-            border-radius: 10px;
-            padding: 9px 12px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 6px;
-            margin-bottom: 8px;
-        }
-
-        .expense-price {
-            font-size: 0.92rem;
-            font-weight: 700;
-            color: var(--navy-900);
-        }
-
-        .expense-total {
-            font-size: 0.76rem;
-            color: var(--text-muted);
-            font-weight: 400;
-        }
-
-        .expense-source {
-            font-size: 0.72rem;
-            font-weight: 600;
-            background: var(--bg-soft);
-            color: var(--navy-800);
-            padding: 3px 9px;
-            border-radius: 6px;
-        }
-
-        .expense-note {
-            font-size: 0.78rem;
-            color: var(--text-sub);
-            line-height: 1.5;
-        }
-
-        /* ==================== SECTION 4: ACCORDION ==================== */
-        .accordion-card {
-            background: var(--bg-card);
-            border: 1px solid var(--border);
-            border-radius: var(--radius-xl);
-            overflow: hidden;
-            box-shadow: var(--shadow-sm);
-            margin-bottom: 20px;
-        }
-
-        .accordion-trigger {
-            width: 100%;
-            padding: 18px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 12px;
+            gap: 2px;
             text-align: left;
             background: #FFFFFF;
-            transition: background 0.2s ease;
+            border: 1.5px solid var(--border);
+            border-radius: var(--radius-md);
+            padding: 10px 12px;
+            min-height: 68px;
+            transition: all 0.2s ease;
         }
 
-        .accordion-trigger:hover {
-            background: var(--bg-warm);
+        .member-summary-card:hover {
+            border-color: var(--navy-800);
         }
 
-        .accordion-arrow {
-            font-size: 0.9rem;
-            color: var(--text-muted);
-            transition: transform 0.25s ease;
-            flex-shrink: 0;
-        }
-
-        .accordion-trigger[aria-expanded="true"] .accordion-arrow {
-            transform: rotate(180deg);
-        }
-
-        .accordion-body {
-            display: none;
-            border-top: 1px solid var(--border);
-            padding: 14px 16px 18px;
-        }
-
-        .accordion-body.open {
-            display: block;
-        }
-
-        .table-wrap {
-            width: 100%;
-            overflow-x: auto;
-            -webkit-overflow-scrolling: touch;
-        }
-
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            min-width: 520px;
-            font-size: 0.8rem;
-        }
-
-        th {
-            text-align: left;
-            padding: 9px 8px;
-            font-size: 0.74rem;
-            color: var(--text-muted);
-            border-bottom: 2px solid var(--border);
-            font-weight: 600;
-            white-space: nowrap;
-        }
-
-        td {
-            padding: 9px 8px;
-            border-bottom: 1px solid #F1F5F9;
-            vertical-align: top;
-        }
-
-        .text-right { text-align: right; white-space: nowrap; }
-        .amt-in { color: var(--green-text); font-weight: 600; }
-        .amt-out { color: var(--red-text); font-weight: 600; }
-        .bal-cell { font-weight: 700; color: var(--navy-900); }
-        .row-now { background: var(--amber-bg); }
-        .row-final { background: var(--green-bg); font-weight: 700; }
-
-        /* ==================== FOOTER & TOAST ==================== */
-        footer {
-            text-align: center;
-            font-size: 0.76rem;
-            color: var(--text-muted);
-            padding: 8px 16px 16px;
-        }
-
-        .toast {
-            position: fixed;
-            bottom: 24px;
-            left: 50%;
-            transform: translateX(-50%) translateY(20px);
-            background: var(--navy-950);
+        .member-summary-card.active {
+            background: var(--navy-900);
+            border-color: var(--navy-900);
             color: #FFFFFF;
-            padding: 12px 22px;
-            border-radius: var(--radius-pill);
-            font-size: 0.86rem;
-            font-weight: 600;
-            box-shadow: 0 10px 28px rgba(15, 23, 42, 0.28);
-            opacity: 0;
-            pointer-events: none;
-            transition: opacity 0.25s ease, transform 0.25s ease;
-            z-index: 999;
-            white-space: nowrap;
+            box-shadow: var(--shadow-sm);
         }
 
-        .toast.show {
-            opacity: 1;
-            transform: translateX(-50%) translateY(0);
+        .member-summary-name {
+            font-size: 0.82rem;
+            font-weight: 700;
+            color: var(--navy-900);
         }
 
-        /* ==================== RESPONSIVE (TABLET & DESKTOP) ==================== */
-        @media (min-width: 700px) {
-            .hero {
-                padding: 26px 24px 34px;
-            }
-            .hero-title {
-                font-size: 1.9rem;
-            }
-            .kpi-grid {
-                grid-template-columns: repeat(4, 1fr);
-                gap: 14px;
-            }
-            .section-card {
-                padding: 24px;
-            }
+        .member-summary-card.active .member-summary-name {
+            color: #FDE68A;
+        }
+
+        .member-summary-amt {
+            font-size: 0.96rem;
+            font-weight: 700;
+            color: var(--text-main);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .member-summary-card.active .member-summary-amt {
+            color: #FFFFFF;
+        }
+
+        .member-summary-sub {
+            font-size: 0.68rem;
+            color: var(--text-muted);
+        }
+
+        .member-summary-card.active .member-summary-sub {
+            color: #CBD5E1;
+        }
+/* ... existing code ... -->
             .pocket-grid {
                 grid-template-columns: repeat(2, 1fr);
+            }
+            .member-summary-grid {
+                grid-template-columns: repeat(4, 1fr);
             }
         }
     </style>
@@ -892,10 +684,10 @@
                 <!-- Step 1 -->
                 <div class="timeline-item">
                     <div class="timeline-dot dot-green">1</div>
-                    <div class="timeline-box">
-                        <div class="timeline-top">
-                            <span class="timeline-date">2–15 ธ.ค. 2026</span>
-                            <span class="pill pill-green">+฿12,000.00</span>
+                        <div class="timeline-title">กองกลางจ่ายค่าตั๋วเครื่องบินขากลับให้จิมมี่ก่อน</div>
+                        <div class="timeline-detail">
+                            Thai Vietjet NRT–BKK (3 มี.ค. 2027) · ค่าตั๋ว ฿7,561.15 + ค่าบริการ ฿151.22<br>
+                            <span style="color:var(--amber-text);font-weight:600;">↳ จิมมี่โอนคืนเข้ากองกลางในงวด 2 ฝั่งขวัญ</span>
                         </div>
                         <div class="timeline-title">รับเงินงวด 1 เข้า Cloud Pocket</div>
                         <div class="timeline-detail">ฝั่งขวัญ (ขวัญ+จิมมี่) ฿6,000 + ฝั่งนิว (นิว+ฟิล์ม) ฿6,000</div>
@@ -982,7 +774,7 @@
         <section id="section-bill" class="section-card">
             <div class="section-header">
                 <h2 class="section-title">💳 บิลงวด 2 (26 ธ.ค. 2026 – 5 ม.ค. 2027) — ดูง่ายรายคน</h2>
-                <p class="section-desc">เผื่อรอบโอน 25–5 ของเดือน · ค่าเริ่มต้นแสดงรายคน 4 คน (โอนผ่าน 2 ฝั่ง Cloud Pocket) · งวด 3: 25 ม.ค.–5 ก.พ. (฿5,000/คน) · งวด 4 ปิดยอด: 15–20 ก.พ. (฿2,225.42/คน)</p>
+                <p class="section-desc">เผื่อรอบโอน 25–5 ของเดือน · รวมทั้งทริป กองกลาง ฿16,476.42 + ส่วนตัว ~฿1,695.68 = <strong>฿18,172.10/คน</strong> (ตรงกับหน้าแพลน) · งวด 3: 25 ม.ค.–5 ก.พ. (฿5,000/คน) · งวด 4 ปิดยอด: 15–20 ก.พ. (฿2,225.42/คน)</p>
             </div>
 
             <!-- Mode Toggle -->
@@ -1003,7 +795,7 @@
                 <div class="pocket-head">
                     <div>
                         <div class="pocket-name">⚖️ เงินเข้า vs เงินออก + เงินตุน (รอบ 2 · 26 ธ.ค. 2026 – 5 ม.ค. 2027)</div>
-                        <div class="pocket-sub">หลังกลับ ตจว. (หลัง 26 ธ.ค.) ขวัญสำรองจ่าย JR Wide Pass รอบ 2 (ขวัญ+จิมมี่ ฿5,712) ได้หากต้องล็อกก่อน แล้วเคลียร์คืนจากงวดนี้</div>
+                        <div class="pocket-sub">สรุปยอดเงินเข้า–ออกและเงินตุนสำรองจ่ายบ้านพักโตเกียวหลังรับงวด 2 ครบ (JR Wide Pass รอบ 2 กดซื้อหลัง 26 ธ.ค. 2026)</div>
                     </div>
                     <span class="pill pill-green">พร้อมใช้ ฿31,292.00</span>
                 </div>
@@ -1053,7 +845,7 @@
             <button class="accordion-trigger" id="cashflow-trigger" aria-expanded="false" onclick="toggleCashFlow()">
                 <div>
                     <div class="section-title" style="font-size:1.05rem;">🧾 ตารางกระแสเงินสด Cloud Pocket ทั้งทริป (ปิดยอด ฿0.00 เป๊ะ)</div>
-                    <div class="section-desc">กดเพื่อดูรายการรับ–จ่ายครบ 13 บรรทัด (15 ธ.ค. 2026 – 22 ก.พ. 2027)</div>
+                    <div class="section-desc">กดเพื่อดูรายการรับ–จ่ายครบ 13 บรรทัด (2 ธ.ค. 2026 – 22 ก.พ. 2027)</div>
                 </div>
                 <span class="accordion-arrow">▼</span>
             </button>
@@ -1106,7 +898,7 @@
                 side: 'โอนให้ขวัญ เพื่อโอนรวมเข้า Cloud Pocket',
                 r1: '฿3,000.00',
                 r2: '฿13,963.37',
-                r2Desc: 'ฐาน 6,251 (5,000 + USJ 1,251) + สำรองจ่ายตั๋วขากลับ NRT–BKK (7,712.37 · Traveloka #1420868624)',
+                r2Desc: 'ฐาน 6,251 (5,000 + USJ 1,251) + คืนค่าตั๋วขากลับ NRT–BKK ที่กองกลางจ่ายให้ก่อน (7,712.37 · Traveloka #1420868624)',
                 r3: '฿5,000.00',
                 r4: '฿2,225.42'
             },
@@ -1143,8 +935,8 @@
                 title: 'JR TOKYO Wide Pass รอบ 2 (ขวัญ+จิมมี่)',
                 price: '฿2,856/คน',
                 total: '฿5,712 / 2 คน',
-                source: 'งวด 2 + เคลียร์สำรองจ่าย',
-                note: 'นิว+ฟิล์มซื้อแล้ว 17 ธ.ค. (Klook VTS-ALNW) · หลังกลับ ตจว. (หลัง 26 ธ.ค.) ขวัญสำรองจ่ายให้ก่อนได้แล้วค่อยเคลียร์คืนจากงวด 2'
+                source: 'กองกลางงวด 2',
+                note: 'นิว+ฟิล์มซื้อแล้ว 17 ธ.ค. (Klook VTS-ALNW) · เหลือขวัญ+จิมมี่ รอกดซื้อหลัง 26 ธ.ค. 2026 จากยอดงวด 2'
             },
             {
                 cat: 'urgent',
@@ -1227,7 +1019,7 @@
             { date: '17 ธ.ค. 2026', desc: 'ขวัญสำรองจ่ายเพิ่มชั่วคราว (เพื่อให้พอซื้อ JR รอบ 1)', amt: '+฿1,425.00', bal: '฿5,712.63', type: 'in' },
             { date: '17 ธ.ค. 2026', desc: 'ซื้อ JR TOKYO Wide Pass รอบ 1 (นิว+ฟิล์ม · Klook VTS-ALNW)', amt: '-฿5,712.00', bal: '฿0.63', type: 'out', rowClass: 'row-now' },
             { date: '26 ธ.ค. – 5 ม.ค.', desc: 'รับงวด 2 เข้า Cloud Pocket (ฝั่งขวัญ ฿18,789.37 + ฝั่งนิว ฿12,502.00)', amt: '+฿31,291.37', bal: '฿31,292.00', type: 'in' },
-            { date: 'หลัง 26 ธ.ค. 2026', desc: 'ซื้อ JR TOKYO Wide Pass รอบ 2 (ขวัญสำรองจ่ายให้ขวัญ+จิมมี่)', amt: '-฿5,712.00', bal: '฿25,580.00', type: 'out' },
+            { date: 'หลัง 26 ธ.ค. 2026', desc: 'ซื้อ JR TOKYO Wide Pass รอบ 2 (ขวัญ+จิมมี่ · รอกดซื้อ)', amt: '-฿5,712.00', bal: '฿25,580.00', type: 'out' },
             { date: '26 ธ.ค. – 5 ม.ค.', desc: 'ซื้อบัตร USJ 1 แถม 1 (4 คน · 2 ออเดอร์ ออเดอร์ละ ฿2,502)', amt: '-฿5,004.00', bal: '฿20,576.00', type: 'out' },
             { date: '~20 ม.ค. 2027', desc: 'ตัดบัตรบ้านพักโตเกียว Kimiko Jujo House (4 คืน)', amt: '-฿18,989.00', bal: '฿1,587.00', type: 'out' },
             { date: '25 ม.ค. – 5 ก.พ.', desc: 'รับงวด 3 เข้า Cloud Pocket (ฝั่งขวัญ ฿10,000 + ฝั่งนิว ฿10,000)', amt: '+฿20,000.00', bal: '฿21,587.00', type: 'in' },
@@ -1338,12 +1130,14 @@
                                         <span class="pill pill-red" style="margin-bottom:4px;">🔴 งวด 2 · ด่วนสุด</span>
                                         <div style="font-size:0.88rem;font-weight:700;color:var(--navy-900);">โอน 26 ธ.ค. 2026 – 5 ม.ค. 2027</div>
                                     </div>
-                                    <div class="round-amount-big">฿12,502.00</div>
+                                    <div class="round-amount-big">฿18,789.37</div>
                                 </div>
                                 <div class="breakdown-box">
                                     <div class="breakdown-line"><span>• งวด 2 ตามแผน (฿5,000 × 2)</span><span>฿10,000.00</span></div>
                                     <div class="breakdown-line"><span>• บัตร USJ 1 แถม 1 (฿1,251 × 2)</span><span>฿2,502.00</span></div>
-                                    <div class="pair-split">แบ่งในคู่: นิว ฿6,251.00 + ฟิล์ม ฿6,251.00</div>
+                                    <div class="breakdown-line plus"><span>• คืนค่าตั๋วขากลับจิมมี่ที่กองกลางจ่ายให้ก่อน</span><span>+฿7,712.37</span></div>
+                                    <div class="breakdown-line minus"><span>• หักยอดขวัญสำรองจ่าย JR รอบ 1</span><span>-฿1,425.00</span></div>
+                                    <div class="pair-split">แบ่งในคู่: ขวัญ ฿4,826.00 + จิมมี่ ฿13,963.37</div>
                                 </div>
                             </div>
 
@@ -1368,10 +1162,13 @@
             } else {
                 const p = people.find(x => x.id === selectedPersonId);
                 container.innerHTML = `
-                    <div class="member-pills">
+                    <div class="member-hint">👆 ยอดงวด 2 ของแต่ละคนไม่เท่ากัน — แตะการ์ดชื่อตัวเองเพื่อดูรายละเอียดครบทั้ง 4 งวด</div>
+                    <div class="member-summary-grid">
                         ${people.map(item => `
-                            <button class="member-pill ${item.id === selectedPersonId ? 'active' : ''}" onclick="selectPerson('${item.id}')">
-                                ${item.name}
+                            <button type="button" class="member-summary-card ${item.id === selectedPersonId ? 'active' : ''}" onclick="selectPerson('${item.id}')">
+                                <span class="member-summary-name">${item.name}</span>
+                                <span class="member-summary-amt">${item.r2}</span>
+                                <span class="member-summary-sub">งวด 2 (26 ธ.ค.–5 ม.ค.)</span>
                             </button>
                         `).join('')}
                     </div>
@@ -1479,12 +1276,12 @@
         function copyLineAnnouncement() {
             const includePocket = document.getElementById('chk-include-pocket')?.checked;
             let text = `❄️ แจ้งเรียกเก็บกองกลาง Japan Winter Trip 2027 (25 ก.พ. – 3 มี.ค. 2027) 🇯🇵
-รวมกองกลาง 7 หมวด: ฿65,905.68 (฿16,476.42/คน · ไม่รวม IC Card)
+รวมกองกลาง 7 หมวด: ฿65,905.68 (฿16,476.42/คน · รวมส่วนตัว ~฿1,695.68 = ฿18,172.10/คน)
 🔗 เช็กบัญชีกองกลาง+เลขใบเสร็จแบบโปร่งใส: https://komorebi-8888.github.io/japan-2027-planner/
 
 🔴 งวด 2 (26 ธ.ค. 2026 – 5 ม.ค. 2027 · ฐาน 6,251 รวม USJ 1,251) รวมเข้า ฿31,291.37
-- ขวัญ: 4,826.00 (6,251 − หักสำรอง JR 1,425)
-- จิมมี่: 13,963.37 (6,251 + สำรองจ่ายตั๋วขากลับ 7,712.37 · Traveloka #1420868624)
+- ขวัญ: 4,826.00 (6,251 − หักสำรอง JR รอบ 1 1,425)
+- จิมมี่: 13,963.37 (6,251 + คืนค่าตั๋วขากลับที่กองกลางจ่ายให้ก่อน 7,712.37 · Traveloka #1420868624)
 - นิว: 6,251.00
 - ฟิล์ม: 6,251.00
 
