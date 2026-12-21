@@ -37,7 +37,6 @@
     </script>
 
     <style>
-        /* Soft, airy Thai typography & smooth mobile experience */
         html, body {
             overflow-x: hidden;
             -webkit-tap-highlight-color: transparent;
@@ -53,7 +52,6 @@
         .tabular-nums {
             font-variant-numeric: tabular-nums;
         }
-        /* Gentle fade-in transition when switching tabs */
         @keyframes fadeUp {
             from { opacity: 0; transform: translateY(5px); }
             to { opacity: 1; transform: translateY(0); }
@@ -65,18 +63,23 @@
 </head>
 <body class="bg-snow text-slate-800 font-sans antialiased min-h-screen flex flex-col pb-12 text-[15px]">
 
-    <!-- =================================================================== -->
-    <!-- AIRY DAYLIGHT HERO HEADER (NO HEAVY DARK BLOCKS!)                   -->
-    <!-- =================================================================== -->
+    <!-- AIRY DAYLIGHT HERO HEADER -->
     <header class="bg-gradient-to-br from-sky-100/80 via-white to-rose-50/70 border-b border-slate-200/80">
         <div class="w-full max-w-3xl mx-auto px-4 pt-4 pb-5 sm:px-6 sm:pt-5 sm:pb-6 space-y-4">
             <!-- Top navigation & update pill -->
             <div class="flex items-center justify-between gap-2 flex-wrap">
-                <a href="https://komorebi-8888.github.io/JAPAN-WINTER-TRIP-2027/"
-                   class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white hover:bg-sky-50 border border-slate-200 text-slate-700 text-xs sm:text-sm font-medium shadow-card transition">
-                    <span>←</span>
-                    <span>กลับหน้าแพลนทริป</span>
-                </a>
+                <div class="flex items-center gap-2 flex-wrap">
+                    <a href="https://komorebi-8888.github.io/JAPAN-WINTER-TRIP-2027/"
+                       class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white hover:bg-sky-50 border border-slate-200 text-slate-700 text-xs sm:text-sm font-medium shadow-card transition">
+                        <span>←</span>
+                        <span>แพลนหลัก</span>
+                    </a>
+                    <a href="https://komorebi-8888.github.io/-JR-Pass-3-/" target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center gap-1 px-3.5 py-1.5 rounded-full bg-sky-50 hover:bg-sky-100 border border-sky-200 text-sky-800 text-xs sm:text-sm font-semibold shadow-card transition">
+                        <span>🚄</span>
+                        <span>JR Pass 3 วัน ↗</span>
+                    </a>
+                </div>
                 <span class="px-3 py-1 rounded-full bg-white/80 border border-slate-200/80 text-slate-500 text-xs">
                     อัปเดต 21 ธ.ค. 2026
                 </span>
@@ -113,12 +116,10 @@
                     </div>
                 </div>
 
-                <!-- Calm progress bar -->
                 <div class="w-full h-3 rounded-full bg-slate-100 overflow-hidden">
                     <div class="h-full rounded-full bg-gradient-to-r from-sky-400 to-emerald-400 transition-all duration-500" style="width: 18.2%;"></div>
                 </div>
 
-                <!-- Mini balance row -->
                 <div class="flex items-center justify-between gap-2 pt-2 border-t border-slate-100 text-xs sm:text-sm flex-wrap">
                     <span class="text-slate-600">
                         เงินติดบัญชีตอนนี้: <strong class="text-slate-900 tabular-nums">฿0.63</strong>
@@ -132,9 +133,7 @@
         </div>
     </header>
 
-    <!-- =================================================================== -->
-    <!-- STICKY 3-TAB iOS-STYLE SEGMENTED SWITCHER                           -->
-    <!-- =================================================================== -->
+    <!-- STICKY 3-TAB iOS-STYLE SEGMENTED SWITCHER -->
     <div class="sticky top-0 z-30 bg-snow/95 backdrop-blur-md border-b border-slate-200/80">
         <div class="w-full max-w-3xl mx-auto px-3 sm:px-6 py-2.5">
             <div class="grid grid-cols-3 gap-1 bg-slate-200/70 p-1 rounded-2xl" role="tablist" aria-label="เมนูกองกลาง">
@@ -157,17 +156,12 @@
         </div>
     </div>
 
-    <!-- =================================================================== -->
-    <!-- MAIN CONTENT CONTAINER                                              -->
-    <!-- =================================================================== -->
+    <!-- MAIN CONTENT CONTAINER -->
     <main class="flex-1 w-full max-w-3xl mx-auto px-3.5 sm:px-6 pt-5 space-y-4">
 
-        <!-- =============================================================== -->
-        <!-- TAB 1: ROUND 2 PAYMENT (3-SECOND ANSWER FOR EVERYONE!)          -->
-        <!-- =============================================================== -->
+        <!-- TAB 1: ROUND 2 PAYMENT -->
         <section id="tab-panel-pay" class="tab-panel space-y-4" role="tabpanel" aria-labelledby="tab-btn-pay">
 
-            <!-- Round 2 Callout Banner (Soft Rose Tint) -->
             <div class="rounded-2xl bg-rose-50/90 border border-rose-200/90 p-4 space-y-1">
                 <div class="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-rose-700">
                     <span class="w-2 h-2 rounded-full bg-rose-500 animate-pulse"></span>
@@ -181,13 +175,10 @@
                 </div>
             </div>
 
-            <!-- 4 Individual Member Cards (All visible at once!) -->
             <div id="member-cards-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3"></div>
 
-            <!-- Selected Person Detailed Card -->
             <div id="selected-person-panel" class="rounded-2xl bg-white border border-slate-200/90 shadow-soft p-4 sm:p-5 space-y-3.5"></div>
 
-            <!-- 2-Side Cloud Pocket Summary -->
             <div class="rounded-2xl bg-white border border-slate-200/90 shadow-soft p-4 sm:p-5 space-y-3">
                 <div class="flex items-center justify-between gap-2 flex-wrap">
                     <h2 class="text-sm sm:text-base font-bold text-slate-900">🏦 สรุปโอนเข้า Cloud Pocket 2 ฝั่ง (งวด 2)</h2>
@@ -211,7 +202,6 @@
                 </div>
             </div>
 
-            <!-- Visual Allocation Bar: Where does Round 2 go? -->
             <div class="rounded-2xl bg-white border border-slate-200/90 shadow-soft p-4 sm:p-5 space-y-3">
                 <div class="flex items-center justify-between gap-2 flex-wrap">
                     <h2 class="text-sm sm:text-base font-bold text-slate-900">⚖️ เงินงวด 2 เอาไปจ่ายอะไรบ้าง?</h2>
@@ -223,7 +213,6 @@
                     ตั้งต้นจากเงินติดบัญชีเดิม <strong class="text-slate-700">฿0.63</strong> + เงินเข้างวด 2 <strong class="text-slate-700">฿31,291.37</strong> = <strong class="text-slate-800">฿31,292.00</strong>
                 </p>
 
-                <!-- Calm Pastel Stacked Bar -->
                 <div class="w-full h-4 rounded-full overflow-hidden flex bg-slate-100" aria-label="สัดส่วนการใช้เงินงวด 2">
                     <div class="bg-teal-400 h-full" style="width: 18.25%;" title="JR Pass รอบ 2: ฿5,712"></div>
                     <div class="bg-amber-300 h-full" style="width: 15.99%;" title="USJ 1 แถม 1: ฿5,004"></div>
@@ -231,7 +220,6 @@
                     <div class="bg-slate-300 h-full" style="width: 5.08%;" title="เหลือยกยอดงวด 3: ฿1,587"></div>
                 </div>
 
-                <!-- Clean 4-row Breakdown -->
                 <div class="divide-y divide-slate-100 text-xs sm:text-sm">
                     <div class="py-2.5 flex items-center justify-between gap-3">
                         <span class="flex items-center gap-2.5 text-slate-700">
@@ -264,7 +252,6 @@
                 </div>
             </div>
 
-            <!-- 4-Round Roadmap Strip -->
             <div class="rounded-2xl bg-white border border-slate-200/90 shadow-soft p-4 sm:p-5 space-y-3">
                 <h2 class="text-sm sm:text-base font-bold text-slate-900">📅 ภาพรวมทั้ง 4 งวด (ยอดฐานต่อคน)</h2>
                 <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-xs sm:text-sm">
@@ -294,7 +281,6 @@
                 </div>
             </div>
 
-            <!-- Copy LINE Announcement Box -->
             <div class="rounded-2xl bg-white border border-slate-200/90 shadow-soft p-4 space-y-3">
                 <label class="flex items-center gap-2.5 text-xs sm:text-sm text-slate-700 cursor-pointer select-none">
                     <input type="checkbox" id="chk-include-pocket" class="w-4 h-4 rounded accent-sky-600 shrink-0" />
@@ -308,12 +294,9 @@
             </div>
         </section>
 
-        <!-- =============================================================== -->
-        <!-- TAB 2: ALL EXPENSES (7 SHARED + PERSONAL CLEARLY SEPARATED!)    -->
-        <!-- =============================================================== -->
+        <!-- TAB 2: ALL EXPENSES -->
         <section id="tab-panel-items" class="tab-panel hidden space-y-4" role="tabpanel" aria-labelledby="tab-btn-items">
 
-            <!-- Clean 3-Metric Summary -->
             <div class="grid grid-cols-3 gap-2 sm:gap-3 text-center">
                 <div class="rounded-2xl bg-white border border-slate-200/90 p-3 sm:p-4 shadow-card">
                     <div class="text-xs text-slate-500">กองกลาง (7 หมวด)</div>
@@ -332,7 +315,6 @@
                 </div>
             </div>
 
-            <!-- Horizontal Filter Chips -->
             <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" id="item-filters">
                 <button type="button" onclick="filterItems('all', this)"
                         class="item-filter-btn shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-bold bg-sky-600 text-white border border-sky-600 transition">
@@ -356,21 +338,16 @@
                 </button>
             </div>
 
-            <!-- Dynamic Expense Cards -->
             <div id="items-list" class="space-y-3"></div>
 
-            <!-- Clear Exclusion Disclaimer -->
             <div class="rounded-2xl bg-slate-100/90 border border-slate-200/80 p-4 text-xs sm:text-sm text-slate-600 leading-relaxed">
                 <strong>หมายเหตุ:</strong> ยอดรวมข้างต้นยังไม่รวมตั๋วเครื่องบิน, ประกันเดินทาง, ซิมเน็ต/eSIM, ภาษีที่พักโอซาก้า (ถ้าฐานเกิน ¥5,000/คน/คืน), ค่าเช่า/ซื้ออุปกรณ์หิมะ GALA, USJ Express Pass / Disney DPA, แท็กซี่สำรอง, อาหาร &amp; ช้อปปิ้งส่วนตัว
             </div>
         </section>
 
-        <!-- =============================================================== -->
-        <!-- TAB 3: RECEIPTS & FULL 13-LINE AUDIT LEDGER                     -->
-        <!-- =============================================================== -->
+        <!-- TAB 3: RECEIPTS & FULL 13-LINE AUDIT LEDGER -->
         <section id="tab-panel-audit" class="tab-panel hidden space-y-4" role="tabpanel" aria-labelledby="tab-btn-audit">
 
-            <!-- Step-by-Step Story of Round 1 (฿12,000) -->
             <div class="rounded-2xl bg-white border border-slate-200/90 shadow-soft p-4 sm:p-5 space-y-4">
                 <div>
                     <h2 class="text-base sm:text-lg font-bold text-slate-900">🔍 เงินงวดแรก ฿12,000 หายไปไหนบ้าง?</h2>
@@ -378,7 +355,6 @@
                 </div>
 
                 <div class="relative pl-7 space-y-3.5 before:content-[''] before:absolute before:left-[9px] before:top-2 before:bottom-2 before:w-0.5 before:bg-slate-200">
-                    <!-- Step 1 -->
                     <div class="relative">
                         <span class="absolute -left-7 top-3 w-5 h-5 rounded-full bg-emerald-50 border-2 border-emerald-400 text-emerald-700 text-xs font-bold flex items-center justify-center">1</span>
                         <div class="rounded-xl bg-slate-50/80 border border-slate-200/80 p-3.5 space-y-1">
@@ -391,7 +367,6 @@
                         </div>
                     </div>
 
-                    <!-- Step 2 -->
                     <div class="relative">
                         <span class="absolute -left-7 top-3 w-5 h-5 rounded-full bg-amber-50 border-2 border-amber-400 text-amber-700 text-xs font-bold flex items-center justify-center">2</span>
                         <div class="rounded-xl bg-slate-50/80 border border-slate-200/80 p-3.5 space-y-2">
@@ -421,7 +396,6 @@
                         </div>
                     </div>
 
-                    <!-- Step 3 -->
                     <div class="relative">
                         <span class="absolute -left-7 top-3 w-5 h-5 rounded-full bg-sky-50 border-2 border-sky-400 text-sky-700 text-xs font-bold flex items-center justify-center">3</span>
                         <div class="rounded-xl bg-slate-50/80 border border-slate-200/80 p-3.5 space-y-1">
@@ -436,7 +410,6 @@
                         </div>
                     </div>
 
-                    <!-- Step 4 -->
                     <div class="relative">
                         <span class="absolute -left-7 top-3 w-5 h-5 rounded-full bg-rose-50 border-2 border-rose-400 text-rose-700 text-xs font-bold flex items-center justify-center">4</span>
                         <div class="rounded-xl bg-rose-50/40 border border-rose-200/80 p-3.5 space-y-2">
@@ -470,7 +443,6 @@
                 </div>
             </div>
 
-            <!-- Full 13-Line Cash Flow Table -->
             <div class="rounded-2xl bg-white border border-slate-200/90 shadow-soft overflow-hidden">
                 <div class="px-4 py-3.5 border-b border-slate-200/80 bg-sky-50/50">
                     <h2 class="text-sm sm:text-base font-bold text-slate-900">📒 ตารางกระแสเงินสดทั้งทริป (13 บรรทัด)</h2>
@@ -494,24 +466,28 @@
 
     </main>
 
-    <!-- Footer -->
-    <footer class="w-full max-w-3xl mx-auto px-4 pt-7 text-center text-xs text-slate-400">
-        Japan Winter Trip 2027 · ขวัญ · จิมมี่ · นิว · ฟิล์ม · โปร่งใสทุกบาท ตรวจสอบได้
+    <footer class="w-full max-w-3xl mx-auto px-4 pt-7 text-center space-y-2.5 text-xs text-slate-400">
+        <div class="flex flex-wrap items-center justify-center gap-2">
+            <a href="https://komorebi-8888.github.io/JAPAN-WINTER-TRIP-2027/"
+               class="px-3.5 py-1.5 rounded-full bg-white hover:bg-slate-50 border border-slate-200 text-slate-600 font-medium transition">
+                ← แพลนหลัก
+            </a>
+            <a href="https://komorebi-8888.github.io/-JR-Pass-3-/" target="_blank" rel="noopener noreferrer"
+               class="px-3.5 py-1.5 rounded-full bg-sky-50 hover:bg-sky-100 border border-sky-200 text-sky-700 font-medium transition">
+                🚄 แผน JR Pass 3 วัน ↗
+            </a>
+        </div>
+        <div>Japan Winter Trip 2027 · ขวัญ · จิมมี่ · นิว · ฟิล์ม · โปร่งใสทุกบาท ตรวจสอบได้</div>
     </footer>
 
-    <!-- Toast Box -->
     <div id="toast" role="status" aria-live="polite"
          class="fixed left-1/2 bottom-5 -translate-x-1/2 translate-y-4 z-50 px-4 py-2.5 rounded-full bg-slate-800 text-white text-xs sm:text-sm font-semibold shadow-lg opacity-0 pointer-events-none transition-all duration-200">
         ✅ คัดลอกแล้ว!
     </div>
 
-    <!-- =================================================================== -->
-    <!-- COMPLETE SELF-CONTAINED VANILLA JAVASCRIPT                          -->
-    <!-- =================================================================== -->
     <script>
         'use strict';
 
-        // ---------- DATA: 4 MEMBERS ----------
         let selectedPersonId = 'kwan';
 
         const people = [
@@ -585,7 +561,6 @@
             }
         ];
 
-        // ---------- DATA: 7 SHARED ITEMS + 1 GROUPED PERSONAL CARD ----------
         const expenseItems = [
             {
                 cat: 'r2',
@@ -689,7 +664,6 @@
             }
         ];
 
-        // ---------- DATA: 13-LINE CASH FLOW LEDGER ----------
         const cashFlowLines = [
             { date: '2–15 ธ.ค. 26', desc: 'รับเงินงวด 1 เข้า Cloud Pocket (4 คน × ฿3,000)', amt: '+฿12,000.00', bal: '฿12,000.00', type: 'in', rowClass: 'bg-emerald-50/40' },
             { date: '15 ธ.ค. 26', desc: 'กองกลางจ่ายค่าตั๋วขากลับให้จิมมี่ก่อน (Traveloka #1420868624)', amt: '−฿7,712.37', bal: '฿4,287.63', type: 'out' },
@@ -706,7 +680,6 @@
             { date: '22 ก.พ. 27', desc: 'Smile Hotel Premium Osaka (ยังไม่จ่าย · รอตัดจ่าย 22 ก.พ. 2027)', amt: '−฿7,514.32', bal: '฿0.00', type: 'out', rowClass: 'bg-emerald-50/70 font-semibold' }
         ];
 
-        // ---------- TAB SWITCHING ----------
         function switchTab(tabKey) {
             const tabs = ['pay', 'items', 'audit'];
             tabs.forEach(function (t) {
@@ -724,7 +697,6 @@
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
-        // ---------- RENDER MEMBER CARDS & DETAIL PANEL ----------
         function selectPerson(id) {
             selectedPersonId = id;
             renderMemberCards();
@@ -812,7 +784,6 @@
             `;
         }
 
-        // ---------- RENDER EXPENSE ITEMS (TAB 2) ----------
         function filterItems(cat, btnEl) {
             if (btnEl) {
                 document.querySelectorAll('.item-filter-btn').forEach(function (b) {
@@ -875,7 +846,6 @@
             }).join('');
         }
 
-        // ---------- RENDER CASH FLOW TABLE (TAB 3) ----------
         function renderCashFlow() {
             const tbody = document.getElementById('cashflow-tbody');
             if (!tbody) return;
@@ -892,7 +862,6 @@
             }).join('');
         }
 
-        // ---------- CLIPBOARD & TOAST HELPERS ----------
         let toastTimer = null;
 
         function showToast(msg) {
@@ -975,7 +944,6 @@
             copyText(lines.join('\n'), 'คัดลอกข้อความแจ้งเรียกเก็บส่ง LINE แล้ว!');
         }
 
-        // ---------- INITIALIZE ----------
         document.addEventListener('DOMContentLoaded', function () {
             renderMemberCards();
             renderSelectedPerson();
